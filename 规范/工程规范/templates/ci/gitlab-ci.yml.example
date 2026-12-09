@@ -1,0 +1,22 @@
+# 未启用示例。按项目实际 Runner/工具链适配后合并到 .gitlab-ci.yml。
+# 镜像须从组织批准的来源核实摘要，不能照抄一个虚构 digest。
+stages:
+  - verify
+workflow:
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+    - when: never
+quality-gate:
+  stage: verify
+  image: 'REPLACE_APPROVED_IMAGE@sha256:REPLACE_VERIFIED_DIGEST'
+  timeout: 20m
+  interruptible: true # 仅验证，不用于生产迁移/发布
+  before_script:
+    - echo 'UNCONFIGURED: use a reviewed image containing Python 3.11+ and the actual application toolchain.'
+    - exit 1 # 替换为真实、遵循锁文件的依赖安装；不能删除后假装已安装
+  script:
+    - python tools/engineering_gate.py
+  allow_failure: false
+# 需配置根 quality-gates.json；合并限制、批准规则、Runner 权限另行配置。
+# 不提供生产发布步骤，不授予生产凭据。

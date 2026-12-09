@@ -1,0 +1,33 @@
+# 未启用示例。适配后才合并到 .github/workflows/quality.yml。
+# REPLACE_WITH_VERIFIED_COMMIT_SHA 必须替换成从官方仓库核实的完整提交 SHA。
+name: quality
+on:
+  pull_request:
+  push:
+    branches: [main] # 改为项目实际受保护分支
+  merge_group:
+permissions:
+  contents: read
+concurrency:
+  group: quality-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true # 仅测试检查，不用于有副作用的生产部署
+jobs:
+  quality-gate:
+    runs-on: ubuntu-24.04 # 按组织批准的 Runner 适配
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@REPLACE_WITH_VERIFIED_COMMIT_SHA
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@REPLACE_WITH_VERIFIED_COMMIT_SHA
+        with:
+          python-version: '3.11' # 仅可选门禁工具；业务运行时另行配置
+      - name: Configure actual application toolchain and dependencies
+        run: |
+          echo 'UNCONFIGURED: replace this step with the real pinned toolchain and lockfile-based install.' >&2
+          exit 1
+      - name: Verify actual project checks
+        run: python tools/engineering_gate.py
+# 本地自测不是业务 CI；请配置根 quality-gates.json 的实际命令。
+# 服务端还需设置 quality-gate 为必需检查，保护工作流/脚本/例外审批。
+# 不提供生产发布步骤，不授予生产凭据。

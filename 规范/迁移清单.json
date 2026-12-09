@@ -1,0 +1,1712 @@
+{
+  "id": "code",
+  "trigger": "进行软件设计、开发、评审、QA 或交付",
+  "files": [
+    {
+      "file": "00_新机先读.md",
+      "sha256": "b2af96aae8c70be52cdd69b0a22f3d8c1aae84e1ce00d2736cd0acfb7193c443",
+      "status": "独立仓接入版",
+      "previous_sha256": "992685d9aa296cee26649691f22a14cc56cac2f2209e9b30058ebbd6850a0df2",
+      "earlier_sha256": [
+        "b0f9816ffc66ccbb804ce2f90e8742125688380bc390df73e24684e7997122a4",
+        "ca7740045819634c9eca2b3fc149c7f47fa6fb7f0ac6539b3f2a1e22c2109bc4"
+      ]
+    },
+    {
+      "file": "AGENTS.md",
+      "sha256": "65a4563ef5cda3749fc5c150b4dea919c80b7d5fe2d10f8da4d119813386820b",
+      "status": "独立仓接入版",
+      "previous_sha256": "26e6c485b846720e40fb078fc002aeb719f90974af98d6f67a446e78b936e568",
+      "earlier_sha256": [
+        "36585ebe63f47949ad9aabdad1ad27645862096d60384402253ac28cacb7fe01",
+        "368288bf0d35581d995926324a70243a1b07b118b55ffae334d090fa8c84e736"
+      ]
+    },
+    {
+      "file": "gstack技能文档/LICENSE",
+      "sha256": "a8667eed21984ffef9ea46bc0ce30d1ffbdf2c945c9a38f99898b454cd7dd5ce",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-autoplan/SKILL.md",
+      "sha256": "4b2e76216ea2547bc035b91c9f7408aa26e9be75e4636079a92af7029dd4f096",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-autoplan/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-benchmark-models/SKILL.md",
+      "sha256": "bd859c1a7bbc5773beaaa60d084c46f21ca554fcbf9a7501e15474c7f8ba0786",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-benchmark/SKILL.md",
+      "sha256": "17f3c4654fcd2fb5dabf53c726766a4830511571c00e582525f0be299b04ac1b",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-browse/SKILL.md",
+      "sha256": "d1c0702759d6b12ca972bf935412887c1f5bb379784c386f4769b32086fa4b85",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-canary/SKILL.md",
+      "sha256": "45a554e5cd7d98bbbcd36fd1ca16df02ac3224b22b747362c1cfd2507c757bf3",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-canary/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-careful/SKILL.md",
+      "sha256": "2f0dd146fd23446977598b295504d20e3479c97eedc43599fb4cf73339050d31",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-claude-code/SKILL.md",
+      "sha256": "c26403c9c8f879489d201b68800e4b484de1cbfa8f788ab575376a6a3636476a",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-claude-code/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-context-restore/SKILL.md",
+      "sha256": "22715295a4a091d252792670c757f704900cbad453533d0f54d0e1ba690c0438",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-context-restore/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-context-save/SKILL.md",
+      "sha256": "08d96750ad5e970e39b2bb6275dbbd43b8ae0d0bee7658c70efda0204e583224",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-context-save/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-design-consultation/SKILL.md",
+      "sha256": "cb23214111fac62bfc46d7b2d7c9abfe4fddf4f393f6d1db740d0c3ef2b9ab27",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-design-consultation/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-design-html/SKILL.md",
+      "sha256": "df14d2c97f75dfac3ec3fdb4ea1e4ef0807a78a93bcce20b6a7d58e879f0615b",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-design-html/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-design-motion/SKILL.md",
+      "sha256": "38527f817cac5c3ded0321d8ebf48df8a8c13ca07e062b6038c1d781cbe63427",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-design-motion/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-design-review/SKILL.md",
+      "sha256": "04b563e5a68e30f4fc586822f582c36ba86842e1daf691c39e5f918024f652e4",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-design-review/sections/build-loop.md",
+      "sha256": "8b78328a3258188fab536b69de9cf6d44024eaddee25326ae35e13d7e1085fdd",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-design-review/sections/craft-audit.md",
+      "sha256": "9d565fa07e13e39d7d28d06ebb20f3851e2e25f821f3996a952ed199696b01f9",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-design-review/sections/outside-voices.md",
+      "sha256": "bb23015624fd78c63721dd2c837f0141006c4e26fe3993021c9435fe10fbddef",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-design-review/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-design-review/sections/test-bootstrap.md",
+      "sha256": "a91cda4440967214362237b4b2255c537b48c35585a9f5bd42b47c609fc78858",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-design-shotgun/SKILL.md",
+      "sha256": "8fa48a111440bb3fdac29fe70690c2792d45c173e9d33d7ee9f644c8376eae29",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-design-shotgun/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-deslop-shared-libs/SKILL.md",
+      "sha256": "09d5dc98d47fea34dfc3ba9bc7aade2efc0db2245fde404e5309d0c2dfeca397",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-devex-review/SKILL.md",
+      "sha256": "dd06e70f66e1c3e354fcc879397a29ba19f56c80efce510c52a3524b53345fab",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-devex-review/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-diagram/SKILL.md",
+      "sha256": "e76ac1487b37936b33674591a6bedde1ad724c7e65e4f774a733819cc4879f23",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-document-generate/SKILL.md",
+      "sha256": "2de340ac771258b6f301f07f936154f0318459518af75848488a9a5658de0b1b",
+      "status": "示例凭据占位版"
+    },
+    {
+      "file": "gstack技能文档/gstack-document-generate/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-document-release/SKILL.md",
+      "sha256": "2e560ad1ea566184e3b0c8c2f249d48adb63786173578397b8d77e764964ee23",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-document-release/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-eval-plan/SKILL.md",
+      "sha256": "595a6587140b170d06da127741ab13897257db54a9cb887068864e37fda6ffb0",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-eval-plan/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-freeze/SKILL.md",
+      "sha256": "751abb7fc2e4fe1fb6e29d44b1e7cf5509b16ca8e90437b3a8765c0850781cfd",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-guard/SKILL.md",
+      "sha256": "04366f734eb01158bb92a5deb7ec6af580975875f6a13e2c16fc987f2e194f80",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-health/SKILL.md",
+      "sha256": "493b73a769ebc3d95b8407ddb4aea34c7d07073b6efc806d7c948268b6acf3c4",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-health/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ios-clean/SKILL.md",
+      "sha256": "cd02c6fabcb09eed4e8f616df8e041f2ae15d773f8f9f185fccc6e89057e1903",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ios-clean/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ios-design-review/SKILL.md",
+      "sha256": "1b943cf7f5662249b432f0ff4e7bbb5fafa9d38a9e4410f79d4dda6f7eee8575",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ios-design-review/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ios-fix/SKILL.md",
+      "sha256": "7b4986d70cc71e062887bc08390d3ae272e419b63eea792e16b114281e31e361",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ios-fix/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ios-qa/SKILL.md",
+      "sha256": "5d3d9428f7b7201b42efff3a681402dda40876a4acbc9f307c9731cf13b9b0dc",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ios-qa/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ios-sync/SKILL.md",
+      "sha256": "91ec83ce3aee871c7cbd99ac1461f753e28ae355b412c919bc79678eae392f0d",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ios-sync/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-land-and-deploy/SKILL.md",
+      "sha256": "60180fbb2a5cbab860929a8f99726a8666f3abf93aeb9836b52e5eb9dd383651",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-land-and-deploy/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-landing-report/SKILL.md",
+      "sha256": "b2ebddff250cac7a15a0744e983f02f94f8a476d2de038815c8528a716eda686",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-landing-report/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-learn/SKILL.md",
+      "sha256": "a1984db41e6d458c111f24984c93cdc53a5534e0199f8bc9d955c4c170c87f90",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-learn/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-make-pdf/SKILL.md",
+      "sha256": "95a5db0129b1ea35164f77c38b1b84f239df6f9867be6a05aea1b8b0388d0076",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-modernize/SKILL.md",
+      "sha256": "0799de3e7c0ab9cdb5174be35427b645cf051d59156f9687d6f8598c14bc3ede",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-modernize/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-office-hours/SKILL.md",
+      "sha256": "4ecf6434a15586f18a9f4a3b773685bd843b223a97352c2fcd12387226d879b3",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-office-hours/sections/design-and-handoff.md",
+      "sha256": "3a41dfc008b3ce655e2e15ddd1f061f3627b7c16a0c7aac9b077e0274fbbe9b4",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-office-hours/sections/phase-2a-startup-diagnostic.md",
+      "sha256": "35ed1e419eca359e454b9f18dddcce0aeb553a0ee519a7e635f4f0b7d484a393",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-office-hours/sections/phase-2b-builder-brainstorm.md",
+      "sha256": "05251d190b32f1da63165e8339211404963556ef5b9cf4c3e46361cbc51027e2",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-office-hours/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-office-hours/sections/second-opinion.md",
+      "sha256": "814bf0bc7e2425222bb713227891ddff7dcf5180e14b3b48903c08d702283bad",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-office-hours/sections/visual-design.md",
+      "sha256": "647bdd89bc65999197b0d99ef9e010f46de6d92b4ab679b9bfac0c1dc223dc4c",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-open-gstack-browser/SKILL.md",
+      "sha256": "c8db7c60f70a8c5b414e4357b4b4896f9c281ebfe0eb211892f7c3e88e687b3f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-pair-agent/SKILL.md",
+      "sha256": "229c82120fa4cb9ad81248725017c7b5a3db6172ad23da18d3218864fdc6abf5",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-pair-agent/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-plan-ceo-review/SKILL.md",
+      "sha256": "f7fab4e6b5a6aa0ada7de33c8b2fd284f94e8db2a440776551867d9ccfd10eef",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-plan-ceo-review/sections/checklist.md",
+      "sha256": "c25c11296ea4a1e0a1723ea640d74a9857956ef9b08368583db74bb9fd1a02e6",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-plan-ceo-review/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-plan-ceo-review/sections/review-sections.md",
+      "sha256": "3335fd496f52c76c2dd53a82e5fa113c63735840096020cfe7c53d5ae352c487",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-plan-design-review/SKILL.md",
+      "sha256": "53b7aa09f1d0e1d921317dc94f1d83d43d30f3557f6b4f9d553a3d86d8bac661",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-plan-design-review/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-plan-devex-review/SKILL.md",
+      "sha256": "ecc1fad2b20275e98988ce976ad46fbf2c2daaadc7ded75aaf387e1f1d4cc280",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-plan-devex-review/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-plan-tune/SKILL.md",
+      "sha256": "ced2cc52d511f8890f70e6616e9c084c28913b1fe50f04ff10a9bacb5c5b71e6",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-plan-tune/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-qa-only/SKILL.md",
+      "sha256": "51c48d019d637d176e41a1e7a8e4ee4242b55bbf7f7f5f38e3d1eb59d0c07278",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-qa-only/sections/exploratory.md",
+      "sha256": "1db27dd7a0047a15fbb8d7fb2e4b66d4fbcfd245fc3dd14cc5117a2607386615",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-qa-only/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-qa-only/sections/reporting.md",
+      "sha256": "74dde7559c27cfdd4f618ef3f10de8e961bb994a6fba0bc5b708cc7847530fa9",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-qa/SKILL.md",
+      "sha256": "a11e42f48424d0e0669a13b17225b3a68840d2caa439c259aca53c9592df923a",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-qa/sections/browser-setup.md",
+      "sha256": "db72c5ec2f2be822c61b6bcddc25e1963d189a88fcbde11e15b13d5fb42c5ea3",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-qa/sections/browser-verify.md",
+      "sha256": "cfa1177c175dd1acef3b943d84419dfedf6219ac5de0110b5bd9b356bf1aa04b",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-qa/sections/exploratory.md",
+      "sha256": "55a7ae6e2f3b4e805272349e07c1ab313d1876efb578d8f5547bd21a34a74a2c",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-qa/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-qa/sections/qa-patterns.md",
+      "sha256": "8f46ba8932e9dfdb37801ced266b2a1c982d11b8396e28e9f4f95912e65b9f3a",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-qa/sections/scope.md",
+      "sha256": "dc4d1a3b6e7f90a5555860bf3cbafa47dc623a7f295428cde8a5de2043b8e245",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-qa/sections/system-functional.md",
+      "sha256": "6f957bc2c372926dd86d36b7f9b52004ee4e5179ca43cbbe2cfbf115f6dc7913",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-qa/sections/test-bootstrap.md",
+      "sha256": "29e32edf6a20d5aede02d40a56235373f278d304f63e4f244d91e530deb92132",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-qa/templates/functional-report-template.md",
+      "sha256": "a3522f105baf1020f3ea533feca7dc79f00cf17c2363191c550c814636990b27",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-retro/SKILL.md",
+      "sha256": "527521910e96a610b913e4b6bcc33bc85f7f4bfb86a0a3174838816f49384e24",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-retro/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-review/SKILL.md",
+      "sha256": "232fc1dfebdc527000a44410c1a46625977f205d01b91f8dcecce8340fb76a33",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-review/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-runaway-stopper/SKILL.md",
+      "sha256": "645d27b97382093b4de1992da189b137c288e0c4eec2fc0893bf217e809866d9",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-scrape/SKILL.md",
+      "sha256": "75f0e8f167f0aeda932f89cd297959d80808ea759098a0de4800d2b2d2e5deae",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-setup-browser-cookies/SKILL.md",
+      "sha256": "b080d2698a4dd163eb7e944a1f288f4e0b863c4acea70effcdc1d4c797c23a27",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-setup-deploy/SKILL.md",
+      "sha256": "94ee7ae9aaf8668e8959f214be58bec6798f910fd1cc3ba2a74cec24b54cb054",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-setup-deploy/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-setup-gbrain/SKILL.md",
+      "sha256": "4b1958dd0820575aba4e3e06d85531e64f4baa4836b6b870828b4d2e90bc2896",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-setup-gbrain/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ship/SKILL.md",
+      "sha256": "7f91aaab89073a12fc8abdcf577bd82cf91de85ae8752377cee7459519f0d434",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ship/sections/adversarial.md",
+      "sha256": "af100c4682035ebe203efc82b8865bae562dbfa31477b38cb8b847aa277f56bd",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ship/sections/apple-release.md",
+      "sha256": "6831cf1ed590fe11ce48cd3113d3e2ff995b1c1dab930d6ae3e8c9d7b553bdc9",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ship/sections/budget-handoff.md",
+      "sha256": "99aa606eacb1dc0945557d2d337f3b67b00308b0c9bb3f9e0dba6cd1f6fab75b",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ship/sections/capy-pr.md",
+      "sha256": "6790d5b49b1450fa59e481c734cf194a536c24a80407532574f1f4254416a443",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ship/sections/changelog.md",
+      "sha256": "00c14a38753c47ca94f0fe81cbea7040640da3dc5a85d7995f6646b13d23e237",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ship/sections/documentation.md",
+      "sha256": "4dbf56551a49f34fe87acf4c0e010d59d0fe3fbf362bb5b9a38f7c5238b39a7a",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ship/sections/greptile-early.md",
+      "sha256": "7dd0d473b9d6faffc8a6156c3c7b59b6a4cbcccf2839be8e89f8eb45c9edf4da",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ship/sections/greptile.md",
+      "sha256": "9dd0af08ceba70d71f6a3d9c34606056a01e7208071cb8b6206034e939dbac7b",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ship/sections/handoff.md",
+      "sha256": "9cdd20ff39837e058b4168a595a9da07313af82ea53d59ca59156d17c509ad17",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ship/sections/measure.md",
+      "sha256": "1efa220a7c0a14284b99bd4f4c021b733cb34e638709a2ccb0251694341530fb",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ship/sections/plan-completion.md",
+      "sha256": "28ef9629e35707407a67e856dfea52ef8ca1a35777c949f5c53a85b966f2a14f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ship/sections/pr-body.md",
+      "sha256": "c6bf948c4c03247fc3e9946029231b345f1ceac10dcf659b28c1327f8ed00d88",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ship/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ship/sections/review-army.md",
+      "sha256": "619b128399afdbe3f42d21abbf789154e9fa13c329a327c6a3ebcabb8ae15af4",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ship/sections/shared-code-reuse.md",
+      "sha256": "2908d1b2c8bd314dcef1bf5ef37c7e8801fd0b231d8d0a8bff6078bf06ddb861",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ship/sections/test-coverage.md",
+      "sha256": "930e0d91f568e243c7d56d622d86042d9d0766b56922324b8040d2bd5cec4acd",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ship/sections/tests.md",
+      "sha256": "ec56d02a33195181e60c37e6b59ef85557833a36f9a3bede35fd3b0fc5710d7f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-skillify/SKILL.md",
+      "sha256": "c1108ca6f2f3d6fb71c8b3fd55cbdc1c8303958f5f0562a395876b12afd16661",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-skillify/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-spec/SKILL.md",
+      "sha256": "cd8ee37a12cd7ef4c79974e446e230d4b1af9aaf58a32ea6df6a99c26453de37",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-spec/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-sync-gbrain/SKILL.md",
+      "sha256": "0949840bdaf4a4a3381a42ddc45523e26b8ebcb61284c597ac77c9b6c4f05628",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-sync-gbrain/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-test-audit/SKILL.md",
+      "sha256": "d1c53cd9c5070fd4412356aa6b80af6c004354c19f93c4a0e9ce309282174ba0",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-test-audit/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ubicloud/SKILL.md",
+      "sha256": "dec737b338cdbea74f0c4cebe2f6a0e313586b7caa7b849a71dc8f4443d94684",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-ubicloud/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-unfreeze/SKILL.md",
+      "sha256": "ddb88234148e19ffb402c0796dfbf903e838204bd2beea4a67ed01c7dacb63ce",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-upgrade/SKILL.md",
+      "sha256": "7d7629178288dbc964ae890e114e5f60c9bff9618cac4a98b44119854d098e7b",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-verify/SKILL.md",
+      "sha256": "635699d83ededda85a213e996b1e0b2340e49e0ef1ac51105837e673ef827f21",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-write-skill/SKILL.md",
+      "sha256": "81074e5ad61d5517eff9287a39ceb80571cf68530c98f4f01bacecf1fe742e9d",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack-write-skill/sections/preamble.md",
+      "sha256": "ca6e0b34eb7bed155f1cce7dfab9cf8154d7041557519431bef59f245282824f",
+      "status": "原件"
+    },
+    {
+      "file": "gstack技能文档/gstack/SKILL.md",
+      "sha256": "bd4865f179208c7795a654027cc7ea026ba93619c3754a91c0c0a311a212d478",
+      "status": "原件"
+    },
+    {
+      "file": "references/astryx-web-ui.md",
+      "sha256": "34535960a989b5d15a973747809aba0363d39c01829fae4e0e963bbc608d8aac",
+      "status": "迁移版"
+    },
+    {
+      "file": "专项约束/Python与异步Agent服务/AGENT.md",
+      "sha256": "5998d14261b16757b12b9931450c560d8391c4f20845925a7fcd2ec7aa964e48",
+      "status": "通用原件"
+    },
+    {
+      "file": "专项约束/asset-acceptance/SKILL.md",
+      "sha256": "cb129422ae18ea436952086f4eeb46b3c6c7780770b9950af8469ba0ec21460d",
+      "status": "去项目化适配"
+    },
+    {
+      "file": "专项约束/contract-aligned-delivery/SKILL.md",
+      "sha256": "36743baa94396451a2699d6c802a34af43d9cbd7632775626e5cea1f598553b6",
+      "status": "去项目化适配"
+    },
+    {
+      "file": "专项约束/evidence-and-evaluation/SKILL.md",
+      "sha256": "b1e12e6971ab20046293e5da3a770d58d7b9ba6d64ecf5bdb63c29286688756d",
+      "status": "去项目化适配"
+    },
+    {
+      "file": "专项约束/mobile-compatibility/SKILL.md",
+      "sha256": "7a97a3425d43f2ea8bf50540cbb54dedc433509932e13da96c47e1e9f8ec97b6",
+      "status": "去项目化适配"
+    },
+    {
+      "file": "专项约束/queue-recovery/SKILL.md",
+      "sha256": "9023016245c2b6546ad2822167fc16fbd9bc1920d328ba72ac544f8cefff3da0",
+      "status": "去项目化适配"
+    },
+    {
+      "file": "专项约束/reference-guided-implementation/SKILL.md",
+      "sha256": "b8a6645fa3a6f1370645cc0ab17aebd255a6262dd540adbde2948ecf612ceafc",
+      "status": "去项目化适配"
+    },
+    {
+      "file": "专项约束/安全审阅与证据.md",
+      "sha256": "f58bff02b3239e49a1f22bcf4849a45abb70acdf395f43b2de9c12e19b380bb1",
+      "status": "去项目化适配"
+    },
+    {
+      "file": "专项约束/提示词变更与模型验证.md",
+      "sha256": "d54bd18603750248ec334f309e2e56697a1e488754e0b6218864f980ca52937e",
+      "status": "去项目化适配"
+    },
+    {
+      "file": "专项约束/改动与回归/AGENTS.md",
+      "sha256": "16e2acdac49f0ba82d02e341ef810fa63e8a941ddd2809232b81f0d657f794f3",
+      "status": "去项目化适配"
+    },
+    {
+      "file": "反查补充目录.md",
+      "sha256": "7586c805f58e261fa1f35728aa38a302f60508b26edc67f1d41186a6bb2a4408",
+      "status": "发行更新",
+      "previous_sha256": "4739b7ee71d9fef2563f788c6d82be43ea1fe64966e307e4e0b5b673965b04a0"
+    },
+    {
+      "file": "官方工具部署.md",
+      "sha256": "df860e1e7c5df6c9585690350821b174a6294d95525af42413e145af0e51d315",
+      "status": "迁移版"
+    },
+    {
+      "file": "工作流程.md",
+      "sha256": "b4cdf251f046f3c720f753eddb0d5ab1030563ca63e90ba49972f517800dfd2c",
+      "status": "发行更新",
+      "previous_sha256": "14af86de6021b3fa67b7d3b91d1a1170d23d27276215bbeb764d55c20af77f1e"
+    },
+    {
+      "file": "工程规范/AGENTS.md",
+      "sha256": "e5d7bec8872cfca825bae999fffa5ee5588db9d7ad78dab9c1fd05847ad2f40f",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/CLAUDE.md",
+      "sha256": "f345d6106910da215c707734c55f4149ec342372276311e0e03b1518eb8ef2f4",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/ENGINEERING_STARTER_README.md",
+      "sha256": "50e2c325a6229d00a46a83d8aaea4187deb33961d6e50a09d97b4b9243e5c7a4",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/PROJECT_CONTEXT.md",
+      "sha256": "b61a48cd1cc26b1171d40c51a267285ab0cc2bc76a0843c56fc6ca65ffb3c06d",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/docs/adr/0000-template.md",
+      "sha256": "7c758ab610f4c297dfb64ebc631cbe4e6816a75f018f4feb524eee40cff63882",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/docs/engineering/adoption.md",
+      "sha256": "c4a7d0fe184034b70c1f210b8fcb48b087bc64827531db0119c90ce57388c8dc",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/docs/engineering/agent-workflows.md",
+      "sha256": "1d621069f4ab5cf7aaf83e60130b8af77ed4952c44925cf2678c61b2d9dfc611",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/docs/engineering/api-contracts.md",
+      "sha256": "49c928b5940846420ab968a3fe7c3b32bd95eb28081c82dc52cd5f013fb4938a",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/docs/engineering/architecture.md",
+      "sha256": "1b5effd8a8d8ef5664c6a5adf84ea1e24a1bd3f6ddb4859f76db471255f86164",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/docs/engineering/ci-cd.md",
+      "sha256": "f376cbb42a19b271a7e19176a3b6cfba2ca092339e508ce4fef81efe6d7a8d1a",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/docs/engineering/concurrency.md",
+      "sha256": "a1045a540490fd0485ca6797454113d6b433fb6553561f23926e8b732acbfdbe",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/docs/engineering/data-migrations.md",
+      "sha256": "a4d2f36f6a621538e873ea08c6ca5a90f048f298367a041bdfc7fe129dcba082",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/docs/engineering/dependencies-config.md",
+      "sha256": "96db6bc0ae8cc13637ef9b3db8caebd5f267a92bc1deb6d05b6b45584221c268",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/docs/engineering/frontend.md",
+      "sha256": "1d762334da6665a0d29e3f2ea01907a645e0471a8e1a164aa89a1a3996b7622a",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/docs/engineering/git.md",
+      "sha256": "ce003f1629a55241d96963a689b3eab6421d6c3b77a4d80fda60b5d709e83883",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/docs/engineering/observability.md",
+      "sha256": "1d0d4bd2f2b4620d0e20bb7576b65fce3e6aae2056936ac61f8b231a9669af28",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/docs/engineering/quality-gates.md",
+      "sha256": "51b71c161c7144b736b71ef93676ab377880bdfe2c2787d6c8ae4148073e914d",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/docs/engineering/security.md",
+      "sha256": "4e57c7a34944b9d12b355f7baa7dc916f2fc24362560f6aedd22b3299ac5a550",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/docs/engineering/sources.md",
+      "sha256": "fe118885e04b7432b8d054fd654632cda717e42fa37df9f284f37d74a24c829c",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/docs/engineering/testing.md",
+      "sha256": "ad821d29ef2a1677c157fb8f7555dd29d2ae5a75f511ad0983f590e73eaf9d53",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/docs/engineering/validation.md",
+      "sha256": "2623a19ab9ded29f4a0c0041732088cdf7cf98be138d83ec45bc74c91c2ea895",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/templates/ci/github-actions.yml.example",
+      "sha256": "d8769f1d4a8ebf598f9acce3a67c47f1f534fc5c3bb9dcf40b6d4726f18a72c4",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/templates/ci/gitlab-ci.yml.example",
+      "sha256": "8d6a6c00879d162bbb6df73a7e500078ce72fb270079b494d62a6d223e87dde8",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/templates/exception.md",
+      "sha256": "cb58ee4e5b581ef3f4ca5bc4540464fd68dc0b0824305a1f742a8588211bb4d3",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/templates/pr-description.md",
+      "sha256": "dd99949f1e3d489796d46bd77e8ac7c8805d9e35f324882d5d5eb5335ea75f25",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/templates/quality-gates.example.json",
+      "sha256": "4cebbe0e91887e8282a78e3cab9ebe88ae10c2bdd35382ed7f980d15e7440596",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/tools/engineering_gate.py",
+      "sha256": "32c0c410cf242ac8e1caea7b26fc9c19d4e574d90f29160e9bbb47b7cda70788",
+      "status": "原件"
+    },
+    {
+      "file": "工程规范/tools/test_engineering_gate.py",
+      "sha256": "044d80db9e7280567346bd32ef7ea3dc979a2d22176b7c5fdd79d3babbd2eb6e",
+      "status": "原件"
+    },
+    {
+      "file": "按需参考/交互设计/LICENSE",
+      "sha256": "498d5bfc94b2d889febe77e0f42da406229db2fe5af7734645e64e55b6720c17",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/algorithmic-color-palette/SKILL.md",
+      "sha256": "60c7ef73f1daaf217dbcb19e01faed9f194a45614e9979bff7a2a495c1946e58",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/app-shell/SKILL.md",
+      "sha256": "a122fd449a2c213a01abeddfc79593c07676302a0235f5bffcb1afe5195b839f",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/authentic-product-representation/SKILL.md",
+      "sha256": "1fa0438d32b3a5b5d2f6870c91ebc6e82ea8e9f93a138d70eae1e00e271a5922",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/brand-visual-language/SKILL.md",
+      "sha256": "28f9cb3d8c12ffcc1c9007a46014d1efcc1853c94b288a701d70767dd2be8632",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/button-states/SKILL.md",
+      "sha256": "8ab323cc69d650b1ae927a7142a31c5f06c66b688b207a5079e1ae6c62fd16da",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/color-mode-and-theme/SKILL.md",
+      "sha256": "04cb6c409f0f594bcb63bc2cc06a42b29357bde6fc562b4b78ec43d0869c03fa",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/component-family-consistency/SKILL.md",
+      "sha256": "2c61cb0b65540672eb4e0e11bf601eb56a1268552e3686434cfeb5a5a186dec1",
+      "status": "发行更新",
+      "previous_sha256": "cf1c3a9a340f8b099e7c91dcc775b7e4b24160bf63dd25ac0fae2144a3cfb7ab"
+    },
+    {
+      "file": "按需参考/交互设计/coordinated-data-views/SKILL.md",
+      "sha256": "ac65cf351fecc9573a90b334ff8a8a822fe9c9f2a7ff17e68e8a47653f5f9f9e",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/data-display-and-selection/SKILL.md",
+      "sha256": "9af194d3002e1ee38e47d99d49124ac3afc6f6a218fd0fe3156466f627c76011",
+      "status": "发行更新",
+      "previous_sha256": "40e62b821e34df201606c03bb0ba3cda16bc8fba277540fcf44bcd9f3188e88d"
+    },
+    {
+      "file": "按需参考/交互设计/domain-expert-configuration/SKILL.md",
+      "sha256": "800e84abb59fe205f511371b35cd2f1bcbe492db004f534bbe694dc1806613b9",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/elevation-and-depth/SKILL.md",
+      "sha256": "9aaf36893c0ccd9caa93d4b2fc4df5f97a70498a0f948aa48baff862c5480215",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/form-design/SKILL.md",
+      "sha256": "758e983bd2b0c3365cb6a82b1c42ff49c31a7bfb6c9b9a836dd2ae28ddc466a7",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/gestalt-ui-organisation/SKILL.md",
+      "sha256": "5577cd7cd565f2c5543c3604aced50002b2bb6091ee565599cfb9b54a17bfe14",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/global-toolbar-controls/SKILL.md",
+      "sha256": "1196ed2b848968e78d2f16f3bb41ecb141e7acd1729cde8cba05942de74fdcf7",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/information-architecture/SKILL.md",
+      "sha256": "0e6380eadb8554455b51e143c1bb4d7c30de4630ae40f90e3e2d446f0bb0a541",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/layout-paradigms-and-consistency/SKILL.md",
+      "sha256": "2e6d9d3514e1d575319c4d60f87b51147d8fc84e343b616ce0a8535d0fbe1a7b",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/loading-states-and-perceived-performance/SKILL.md",
+      "sha256": "6966282fd356d3e84bce09788c73975b9b6cb0c6563a9c5cf33de0da2ac16048",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/marketing-vs-product-system/SKILL.md",
+      "sha256": "e7a26497b308f80ac69163a51f4c00594f7c6baf681db713ce4e1f8fa9ecb91f",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/micro-interactions/SKILL.md",
+      "sha256": "2fe6eed2512dc011d4a14bd12b8366549f5c3e64426fc001eef495c5461ca4db",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/modal-and-overlay-patterns/SKILL.md",
+      "sha256": "2acec3aedcb9f426ab42f54d9f06cf317b5835eab0a697c34189261b0e2c4200",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/modular-scale-typography/SKILL.md",
+      "sha256": "441999e39e8e210ef1b4df9d33cfcbd74c86071c62d956bea0264b7ca42aa605",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/motion-and-storytelling/SKILL.md",
+      "sha256": "42150bd1ef7273de224703888877a2f79c001c6f664626724a994781194aa937",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/nielsen-usability-heuristics/SKILL.md",
+      "sha256": "edd4cb54e073c07c1c38ea7715467144fb4ed70906217ab151f7f75593ed8908",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/notifications-and-recovery/SKILL.md",
+      "sha256": "7cb092b41b5d409e63a235856dcabc36115f963cb66b0ce4556941a640da418b",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/operational-expert-tool-ui/SKILL.md",
+      "sha256": "715e25a31f53e603a44253b51269a2e14ec003e6a845bd3ca2d66dc38f547572",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/performance-and-web-vitals/SKILL.md",
+      "sha256": "f934ccf0b8c5a1c150eb2cf2a533f3b1b433883e46f54df967fa6b6da3419637",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/real-world-metaphors/SKILL.md",
+      "sha256": "73f12445e289179c05f0521319a22d925cbf814b012d29bca421acf17793407b",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/repeated-component-alignment/SKILL.md",
+      "sha256": "cec84cd6270b1a4cfc9062b2fca09dda5b8a4b8f762a8b750584b98afe2dfb56",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/responsive-paradigms/SKILL.md",
+      "sha256": "0c0fd9a9060ae77d3eb2f5ed6c07136b2a85e26f44646db7537f2ec015546d68",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/scroll-areas/SKILL.md",
+      "sha256": "ed9e20362ec0e23e58989be3912e050a729982c9ae38143b5a56c86cdfab333c",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/semantic-html-and-seo/SKILL.md",
+      "sha256": "8da6d428a92ad04970d00f21ba27515cadd271f9fbbd99b8559796d7784744d3",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/sizing-units/SKILL.md",
+      "sha256": "3584d95422db86f3979160cc7f0dddc714a9fbedd8b7f7e37bc584e21074adc5",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/status-colors-and-errors/SKILL.md",
+      "sha256": "6dcf62a9bbff4c51d65a719fd2b1523a313419b8c16fd5fc56ea8013b9982ddf",
+      "status": "发行更新",
+      "previous_sha256": "4a6e0e3ac5a01f1e300819b75790d124c9ac9ffd2df6d462841b7dca2f4f1d8f"
+    },
+    {
+      "file": "按需参考/交互设计/sticky-and-fixed-elements/SKILL.md",
+      "sha256": "c45f6f3fa3e3d1a453e993d1122cf1bbd0266f1ff320edbeeb82b254761f5c8f",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/surface-separation/SKILL.md",
+      "sha256": "9183bb531aabc36d5e1e54bf15056bbc55da093b0f61ae56a8e970823d902c0a",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/tab-navigation/SKILL.md",
+      "sha256": "c9c95f1f7fcfb0388e1d91dd1ce520f0981bcd437e099c2bd1f242f6a999be80",
+      "status": "发行更新",
+      "previous_sha256": "d43aed6983f46009decde379afea9f41a294de8028a518bb504d40bdd13ecdc3"
+    },
+    {
+      "file": "按需参考/交互设计/ui-context-and-scope/SKILL.md",
+      "sha256": "8c71fa625a0a18b8be9bc3f177dfbfeaa543a7e39a6e5e7cd5545d7c7ee45483",
+      "status": "发行更新",
+      "previous_sha256": "f15787647ba23760d1c89678a86dc8c4d804b92e64c47d70bc05ae53b466d890"
+    },
+    {
+      "file": "按需参考/交互设计/ui-density/SKILL.md",
+      "sha256": "4aa73f1e50eea387a3d6eb52252f80d935a8dc5a17e70e53dfb1d7ca05eaa96c",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/user-flows-and-guided-paths/SKILL.md",
+      "sha256": "6d53141a5f34044c54511b29113a4cf4b02627f52ea8de86ce58345d127bf22a",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/visual-emphasis-and-hierarchy/SKILL.md",
+      "sha256": "e9daa1d6078e5877560630bf3241c6081aa4c87024e8ea63dc0bcb788c045eb9",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/交互设计/wcag-accessibility/SKILL.md",
+      "sha256": "a9432d614ee0cb46eccd7db5a1e953afd13f6664d746ec5a42ba736f2e98d16f",
+      "status": "通用原件"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/anti-slop/ANTI-SLOP-REFERENCE.md",
+      "sha256": "c3c9ed15efa75256f49aeb9fda341be7c2746b72e23f4d1ea97b27d44c86f862",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/anti-slop/ANTI-SLOP.md",
+      "sha256": "5eafea47cc9f1b784ceb2a5f0651d1ed26a1eeac5b7aa01ba96847dabe49f917",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/anti-slop/LICENSE",
+      "sha256": "47aad2b967d69aedcb7ae34cf40b1c012e9ff42c7958ce9c20efe2fbce124d92",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/anti-slop/tools/director-review.md",
+      "sha256": "f4e512f3ace8a3432fcb452567925784d113c964609b112602096d2069fc4e48",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/anti-slop/tools/stranger-test.md",
+      "sha256": "81d05a2095567a62a6ef36f665bffee139aec6ecca301c784dadfbbd67375327",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-design-workflow/LICENSE",
+      "sha256": "827aa628a692d33cacf357d013c6cdf704a141883cbb311a703cdcdd3acd83e8",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-design-workflow/config/export-params.yaml",
+      "sha256": "f766f3ad7598b1bb34cb016c8baeddb5da3d0e80be1d2883bcd517c71f10bab2",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-design-workflow/config/slice-rules.yaml",
+      "sha256": "3fe985711a321cc89a95231ab4b834da1d693cb6a17b6aa4af3d9e3de8e81810",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-design-workflow/schemas/component.schema.json",
+      "sha256": "3e742b815c30bcafbd81cc1233220e125d9b827a65d6c7512c4a2224a5e0420a",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-design-workflow/schemas/ui-token.schema.json",
+      "sha256": "8feb7392ccd8cebb209b29b134e27a560eb52ddfb405c9f91dfa738e28b22ba6",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-design-workflow/skills/game-ui-component-breakdown/SKILL.md",
+      "sha256": "4a7dabe3da6949b838a3095f7df75d94de0b624fc7540e07b5ea5c3a201300cd",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-design-workflow/skills/game-ui-component-breakdown/references/naming-conventions.md",
+      "sha256": "e1da658b092592fdfcbe6f4f4fe7f69da90c57737e48190f19c1bc1f510bc4a1",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-design-workflow/skills/game-ui-extension/references/screen-taxonomy.md",
+      "sha256": "a0e12d23a1ea68cb031ee0cab3e03873c0a5df1919f661461c8d99dfd1250f07",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-design-workflow/skills/game-ui-specification/SKILL.md",
+      "sha256": "7800dec38e3434798c887f0acb79ff00705e92e54c19b7a1167c8f0831a7985c",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-design-workflow/skills/game-ui-specification/references/design-tokens.md",
+      "sha256": "fc5f20c9cea4d2fff0d524a8b485761cba95d3ddf5f23efeaccf970aa5a9719c",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-design-workflow/skills/game-ui-sprite-sheet-splitter/references/slice-rules.md",
+      "sha256": "a62e41d6e242e115dc84038a20abcefd20d8388c4a725b7ffff393f23fe5ac09",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-design-workflow/templates/contracts/asset-manifest.yaml",
+      "sha256": "bf2c296310278c9e5519d0f46d0e06f5dc4e4f7899a58ea9fd6ce47720c18e4b",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-design-workflow/templates/contracts/atlas-contract.yaml",
+      "sha256": "66880b89cd2d48b1d8c29eb1fc9699b3e712d6be09d5273475bc107104aa2bdf",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-design-workflow/templates/contracts/component-contract.yaml",
+      "sha256": "b45b8210b545bb340c1b29208ac4a54282e63f32b4dad8fa8cbe2789c07f6ef2",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-design-workflow/templates/contracts/export-contract.yaml",
+      "sha256": "eac3b5edcccf38d1a5664c20f3a35a91c3919c8b8e6cefa81aebcdf67a2757a1",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-design-workflow/templates/contracts/screen-contract.yaml",
+      "sha256": "44669a9883197d9a0d6c9278ebcc3d031c459a95b5fe9ea15bf64975bd05f044",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-design-workflow/templates/contracts/sprite-contract.yaml",
+      "sha256": "75f843f8eca7851dd8da9e1e5ed40b2b3818e9da0b89eb9cbd0a5ba674632193",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-design-workflow/templates/contracts/style-contract.yaml",
+      "sha256": "0c46201c66f3b57bbb9d20fd4ffa690e53979c146aad57fd0d4b1575acdf30de",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-discipline/LICENSE",
+      "sha256": "da74d3fe7a7165e27935a59161f580109528bc860e9a3ccef19fab9a23c591c4",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/game-ui-discipline/skills/game-ui-discipline/SKILL.md",
+      "sha256": "639d76445d767c6c7ab3488360605a54ddbb49340253b7febaecee592235e2bc",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/LICENSE",
+      "sha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-accessibility/SKILL.md",
+      "sha256": "7f943812c4f3e89372fc2b094f73148dc1eb424676e8532dd57730b89016e32a",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-accessibility/focus-and-keyboard.md",
+      "sha256": "ace66413242a31df97f1d5101bddc98d871c97716cbc936a439291ea5fda7e54",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-accessibility/forms.md",
+      "sha256": "ed63f7424eb1d3515e4261504467d77840317dda7c0df86c965ee334b3499589",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-accessibility/hit-areas.md",
+      "sha256": "c723a5c5a0935148dbf54dcc1b9fa140251f50a6e953ed79f77af498eae3b615",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-accessibility/motion-and-zoom.md",
+      "sha256": "743bae6a93843ff07ebb283d8de31e3ecd184e04f8de639b0e3b0949088fc13a",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-accessibility/reporting.md",
+      "sha256": "6203f74162d308d844bd6db8b677502757da922b274ef72cacdba63819073659",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-accessibility/screen-readers.md",
+      "sha256": "a65faa6f28ef972b71328d5aaafb1c13fc9796b02bfa0557ae23a02569267c3b",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-accessibility/semantics-and-aria.md",
+      "sha256": "dfbadab983f65cd5f666ee4e1aecdf9a243ea206876a3f575a12f0b1314f6e37",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-motion/SKILL.md",
+      "sha256": "cb2da9e1ad468e2c3c80ec8070c0c3d1ecddd585834418cf0b45cc49e8dc82c3",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-motion/drag.md",
+      "sha256": "0f66fefb30518f9fd66e9d0c281048a1d755f118123381938c0520dc4bcbcc1b",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-motion/enter-exit.md",
+      "sha256": "f06e041992dd06f6f4758d501794a86b9df7fa1f3feac7f34564bc3eac8eedf1",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-motion/icon-transitions.md",
+      "sha256": "f89c6a3e63128a64e5502a37118977e30e52d857faa48b514f823fa3e42ae65e",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-motion/layout-animation.md",
+      "sha256": "3c93a3cad5c1fa4425246526764521662ab18322eff0b81deb0154b44fd8fc7d",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-motion/performance.md",
+      "sha256": "4d8f37cd45317280563ccd636ff63756435a5ee5bcd7ec822fe85195d0b1347c",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-motion/reporting.md",
+      "sha256": "6678abcc298b094410621253d7fb19df6fe1970d4b667ca0b3987ec7cc6b24ea",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-motion/slow-motion.md",
+      "sha256": "23264f6b3ad314d4f5705fcf7d2a19b357720e7efca595e355c9dd8a2be60096",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-motion/transitions.md",
+      "sha256": "2e9c791563df67fcb884a9a679051d90ddc3532321aa4e7cd078d5d7d386b507",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-typography/SKILL.md",
+      "sha256": "b3ce4facc8a774baa5b456d1f1958e91bf4b12e489789ea4308a25dcdc9bf2b4",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-typography/choosing-fonts.md",
+      "sha256": "a5c1691ebc68d09f094638ed7133a4cd67d1a58e5d59f8cebce2562540ac1b46",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-typography/css-cheat-sheet.md",
+      "sha256": "c8af752864f740583c183d1793bc6049c5e11475f4ddca16d325429f3578e3f8",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-typography/details-and-accessibility.md",
+      "sha256": "705176db1784beed8b85086dd92dcfad6658e61fa8f9d017e648005029b7ab23",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-typography/reporting.md",
+      "sha256": "f644606a4e399860501c2f106987e7d5d34518e59e427402fcaed75b0eba2991",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-typography/spacing-and-sizing.md",
+      "sha256": "c82c5951893945c50acdb631fbf73a70bddc855ff56e58ded55012199fb7c183",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-typography/variable-fonts-and-opentype.md",
+      "sha256": "bd590fbb10001e69771ddfd0eaec656d72de04eaccba45cae769dcc8c7e4963d",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/better-typography/wrapping-and-punctuation.md",
+      "sha256": "db373af9d72884eb5d84cd7ad89a7e62519fe3e6cb03c7aa15f1bae818072e2c",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/break/SKILL.md",
+      "sha256": "bd8bc31723eb0a1c927edec30757cb16fb99309cf9614da87dd00dd96b406f34",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/break/scenarios.md",
+      "sha256": "1db84afedc194c5959dfcb8ecad3466fc929e197159216c9db72588ed88c1fc5",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/state-machine/SKILL.md",
+      "sha256": "658ff671aaa710424520a99734adf44fc8b97baaf69e604b38776e7e96a7ae7e",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/jakubkrehel-skills/skills/state-machine/switcher.md",
+      "sha256": "32f0f1c82362557bfc7f83554359883b0c3d931d578ec8a7a390529699973c6d",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/mortheva/LICENSE",
+      "sha256": "60ccac0b918e39381750c209e063dcb6d92a6fdd15683bdd9027325cac348211",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/mortheva/skills/mortheva/data/conformance.csv",
+      "sha256": "5c952833d351b28da0670c43edcda2c758fba8aa0857c4b4619ad25b152438ac",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/mortheva/skills/mortheva/data/game-ux-rules.csv",
+      "sha256": "fd43507b7738361ee6328744d09dc0622c1d63ba742ff1b2e8c9fe6e0dab03e5",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/mortheva/skills/mortheva/data/hud-patterns.csv",
+      "sha256": "6ebaa864ed4d537a9f90f49fcca37c3fbce0a04b8644426f51c247df45b6cdbf",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/mortheva/skills/mortheva/references/conformance.md",
+      "sha256": "4620849e0e0d55bea500ab6b53b4c34ef6337b84fc89fd7a791922aa50faea60",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/mortheva/skills/mortheva/references/craft-floor.md",
+      "sha256": "a85554495b4aa15202bf6d865e1424486922682cb8f7cc680a7a5c578fca73e7",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/oil-ui/LICENSE",
+      "sha256": "d44a3ca218007a85d3be41a0b76553d746e42336c7a63c6c6687d2619199c3c4",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/oil-ui/references/layout-and-viewport.md",
+      "sha256": "025c3ba31820b94cad33e623d12a058a97b256b2616e3f7fd499027c5b428e59",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/oil-ui/references/motion.md",
+      "sha256": "6312d6288c6a218b9d0860409be915c37f65df00a1935e283b04449a398dc366",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/oil-ui/references/scroll-narrative.md",
+      "sha256": "f4226b81c67a5c9238d27b1bf778d869467c63711e9c0888698461ce0cc482e6",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/oil-ui/references/ux-review.md",
+      "sha256": "9f77cb5d2603c1b68e935052af7faa3b4f04d85de2f1578f4fd84650b1bf2297",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/unslop-anything/LICENSE",
+      "sha256": "4cf168edf06fa6ee377555f71f9a68daefb8c0233453612086ba7a63370d05f4",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/unslop-anything/skills/unslop-anything/reference/android.md",
+      "sha256": "713a93d1b298c78e7ad52f4a82b97c1777103d976075a1d8271547f68db1a365",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/unslop-anything/skills/unslop-anything/reference/ios.md",
+      "sha256": "c756f8f8a24f10df7a061330f489512d6beaa9692de71782d5aefbb077764377",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/unslop-anything/skills/unslop-anything/reference/performance.md",
+      "sha256": "475a12d8b75152f2ea099b9bc7902eb5681b16add051cd4d31a1d51727281159",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/unslop-anything/skills/unslop-anything/reference/rtl.md",
+      "sha256": "c43e4822f2ddade84265b0ea8ec50cdd4ba697a2e4043381879cd39f5a3cb54e",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需参考/界面与游戏专项/选读索引.md",
+      "sha256": "364783c682e9b6a54f9511ba8769085ee92cb8046b7d35a24ba411f7783d5aee",
+      "status": "本版新增"
+    },
+    {
+      "file": "按需平台工具/douyin-ide/SKILL.md",
+      "sha256": "93c328cb8ca367067e364a34a166574e6a5fb1507f2a40a9d4511cd50c911890",
+      "status": "原件"
+    },
+    {
+      "file": "按需平台工具/douyin-ide/references/automator.md",
+      "sha256": "07ae4b6ec24704e82cb4196b10dcac981a1aadb71116695712effb98127f4711",
+      "status": "原件"
+    },
+    {
+      "file": "按需平台工具/douyin-ide/references/compiler.md",
+      "sha256": "022901fdbf5c645b73deb03cb5c17bda220b6bbf439cb95508d0799dfd7e2090",
+      "status": "原件"
+    },
+    {
+      "file": "按需平台工具/douyin-ide/references/debugger.md",
+      "sha256": "906bd5a1458ac93691b89f7704f13bcbf1386044516ff7121156bda8032725ad",
+      "status": "原件"
+    },
+    {
+      "file": "按需平台工具/douyin-ide/references/environment.md",
+      "sha256": "3e4bbed0351ab620250dccd7279306891824877b2505d478fae22420a010ffd2",
+      "status": "原件"
+    },
+    {
+      "file": "按需平台工具/douyin-ide/references/previewer.md",
+      "sha256": "5deff0fa54f4dd50a76a136cc43226a491383d41a2c3bcca798c24f7e7fbd971",
+      "status": "原件"
+    },
+    {
+      "file": "按需平台工具/douyin-ide/references/runtime-state-chain.md",
+      "sha256": "a85d61d620a4c79e2f53f797afef614823ea1601cfe1a54510de0fd508856318",
+      "status": "原件"
+    },
+    {
+      "file": "按需平台工具/douyin-ide/version.yaml",
+      "sha256": "c49955f47bb2591825458c9177a5290875804899b5ea687f3e287c3f08aca220",
+      "status": "原件"
+    },
+    {
+      "file": "按需平台工具/douyin-interest-card-cli/SKILL.md",
+      "sha256": "ffd1c95a72c8fcce71747a64db24cb18f76a005a81c9439e136e97a6018fb3ec",
+      "status": "原件"
+    },
+    {
+      "file": "按需平台工具/douyin-interest-card-cli/references/basic-info.md",
+      "sha256": "1434eb739c7de0300b44d1f057d9a2123450bd757bb41a743e4b0852d3306005",
+      "status": "原件"
+    },
+    {
+      "file": "按需平台工具/douyin-interest-card-cli/references/card-background.md",
+      "sha256": "c406eef9a34cadf8fb67f07f71b45bc09b3c1e2edac5ec092a6f7d937635e1f6",
+      "status": "原件"
+    },
+    {
+      "file": "按需平台工具/douyin-interest-card-cli/references/publish.md",
+      "sha256": "90079acd1c2b8df404e14198f955846fd33f37193a92d6041697cd2a55a30c2c",
+      "status": "原件"
+    },
+    {
+      "file": "按需平台工具/douyin-interest-card-cli/references/transparent-assets.md",
+      "sha256": "15b81d356addc8d0577ef78aa649aac596a3be72a28c05c8587e19a836c676af",
+      "status": "原件"
+    },
+    {
+      "file": "按需平台工具/douyin-interest-card-cli/scripts/chroma_key.py",
+      "sha256": "9b097fecd34c9686981d711d17fd5ad9865391f800d0877a5393b4d9ca1b6a6d",
+      "status": "原件"
+    },
+    {
+      "file": "接入.py",
+      "sha256": "3683c9cd547baa9ed77884df3359e09bf6f97c40d2e213dafd6dc5495b35d07d",
+      "status": "发行更新",
+      "previous_sha256": "b4bab53019ea5f7a392ec22a211e59347ea678f7d03aef2f068d9eaa541f16cc",
+      "earlier_sha256": [
+        "95d5af6711dd90359f142c805eaecf904c67b305f63dfd4de556ca9fecd0e647"
+      ]
+    },
+    {
+      "file": "本版增补目录.md",
+      "sha256": "a13c9543e149c532d1ebd7da40d2da6dbe151dd67b7cb5483e2f885419ac5a66",
+      "status": "本版新增"
+    },
+    {
+      "file": "约束/仓库级协作.md",
+      "sha256": "30f4eec23ed40450ffab195e11501d11e8d5d0e026ab9f3abf225c0a57f720d1",
+      "status": "迁移版"
+    },
+    {
+      "file": "设计参考/frontend-code-standards/SKILL.md",
+      "sha256": "9170bc615fa8fb781a3c2bd8fb39a60d4ac5f6e044f6bfadb874cbe0de815ccf",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/frontend-code-standards/references/html-css.md",
+      "sha256": "c459b642e1f9c1f97e613f8cc7110b7fc9d8d3dcc4751bae9b34245937a1776c",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/frontend-code-standards/references/naming-structure-review.md",
+      "sha256": "3a52fdb1c7e1f7f606e65f01df3e4fd869c547fc9f07034e14a62eb5b4dc7e10",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/frontend-code-standards/references/react.md",
+      "sha256": "67d016986c3da72b729842dea55be248d96765f3b17f9055b4b63393a5a8479e",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/frontend-code-standards/references/sources-and-conflicts.md",
+      "sha256": "604019a0a99cb5b79466362cd5254d3e8607d4b5449165ac4d5e0df26e132373",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/frontend-code-standards/references/typescript-javascript.md",
+      "sha256": "93bfca03572d03b8329d304486e623489d64efbfee4b27eebd864ce70aa54eec",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/frontend-code-standards/references/vue.md",
+      "sha256": "81b10ae3b67c89e3bb92e2d7614669806774995bfc178cb73f1aa11c08a98ff1",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/game-ui-design-handbook/SKILL.md",
+      "sha256": "e061e461c2e203cc1fb7737b7d237d87de1d349360d5298e7695db3ce3a6abe9",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/game-ui-design-handbook/references/accessibility.md",
+      "sha256": "c97302e53d2e0241f0f04c3786e9cb83496c63335e0a312d1542ef20ec999084",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/game-ui-design-handbook/references/hud-and-layout.md",
+      "sha256": "83bd218f4322b5208f8984960512be8b709f0abe6670f2f627bcc9ed0b688565",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/game-ui-design-handbook/references/inventory-menus-feedback.md",
+      "sha256": "937a2d4b13ac1da5ed3ad16e1eb03330e5b694c6e988642ac72fbbbf8b686cf4",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/game-ui-design-handbook/references/platform-notes.md",
+      "sha256": "735b9b5698bc63cb938eaaa2cf81f33aa6ca1d921d0144328076b2923255168d",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/game-ui-design-handbook/references/sources-and-conflicts.md",
+      "sha256": "35be26e2e30b53e8bfccf467fc1f5d425800459b9c81c2da6536253645799c78",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/game-ui-design-handbook/references/touch-and-input.md",
+      "sha256": "8393ef18e31f00f4493e5da93897a1828045f384ff50127017032a3add9b9b75",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/product-ui-design-handbook/SKILL.md",
+      "sha256": "95bae87818483e56e198d5779133b825d23e34d653cf5fd79582585758c16ce0",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/product-ui-design-handbook/references/color-contrast.md",
+      "sha256": "30318c7271259a790250a372c89c93b6edb0f697d72cd9a18232153e2d642a46",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/product-ui-design-handbook/references/components-states-motion.md",
+      "sha256": "633301a6c675af209dc5f4e7657ef2d77f1907f2fa985d0a75a302b6b4106624",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/product-ui-design-handbook/references/sources-and-conflicts.md",
+      "sha256": "33204a1cdeb7e7abc059d05d653210753e5682345cf6258fe067c4366be31420",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/product-ui-design-handbook/references/spacing-layout.md",
+      "sha256": "d7d0ab1123e51ad13a6b839ea19e0cf94a65419bc35c19b4842147d963cb93a4",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/product-ui-design-handbook/references/system-profiles.md",
+      "sha256": "1bb418863d73f13852d1f7d2d4ffe86d8ea9f2e03fa81f3b0dcd8886bb197721",
+      "status": "原件"
+    },
+    {
+      "file": "设计参考/product-ui-design-handbook/references/typography.md",
+      "sha256": "bc946b0e76ca3f229f7f0ee89abdcdda46e9cfa57a3d9e8b43051c645c446f1a",
+      "status": "原件"
+    }
+  ]
+}

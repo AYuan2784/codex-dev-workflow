@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "max_seconds": 900,
+  "checks": [
+    {
+      "id": "format",
+      "kind": "run",
+      "command": [],
+      "cwd": ".",
+      "timeout_seconds": 120
+    },
+    {
+      "id": "lint",
+      "kind": "run",
+      "command": [],
+      "cwd": ".",
+      "timeout_seconds": 120
+    },
+    {
+      "id": "typecheck",
+      "kind": "run",
+      "command": [],
+      "cwd": ".",
+      "timeout_seconds": 120
+    },
+    {
+      "id": "unit",
+      "kind": "run",
+      "command": [],
+      "cwd": ".",
+      "timeout_seconds": 120
+    },
+    {
+      "id": "build",
+      "kind": "run",
+      "command": [],
+      "cwd": ".",
+      "timeout_seconds": 120
+    },
+    {
+      "id": "secrets",
+      "kind": "run",
+      "command": [],
+      "cwd": ".",
+      "timeout_seconds": 120
+    },
+    {
+      "id": "architecture",
+      "kind": "run",
+      "command": [],
+      "cwd": ".",
+      "timeout_seconds": 120
+    }
+  ]
+}
